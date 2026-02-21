@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/DSA/DSA.iml" filepath="$PROJECT_DIR$/DSA/DSA.iml" />
       <module fileurl="file://$PROJECT_DIR$/Monkey typing game/Monkey typing game.iml" filepath="$PROJECT_DIR$/Monkey typing game/Monkey typing game.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/java projects.iml" filepath="$PROJECT_DIR$/.idea/java projects.iml" />
       <module fileurl="file://$PROJECT_DIR$/javaprojects/javaprojects.iml" filepath="$PROJECT_DIR$/javaprojects/javaprojects.iml" />
